@@ -1,36 +1,64 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Rafael Jaramillo Estrada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
-  <h1>Contact Details</h1>
-  <ul>
-    <a href="mailto:rjaramilloe97@gmail.com?subject=feedback">Gmail - Business</a>
-    <br>
-    <a href="mailto:rafael_jaramillo_e@hotmail.com?subject=feedback">Outlook - Personal</a>
-    <br>
-    <a href="https://www.fiverr.com/rjaramilloe97?up_rollout=true">Fiverr - Business</a>
-  </ul>
-  <hr>
-  <form action="mailto:rjaramilloe97@gmail.com?subject=feedback" method="post" enctype="text/plain">
-    <label>Name:</label>
-    <input type="text" name="yourName" value="">
-    <br>
-    <label>Email:</label>
-    <input type="email" name="yourEmail" value="">
-    <br>
-    <label>Message:</label>
-    <br>
-    <textarea name="yourMessage" rows="10" cols="30"></textarea>
-    <br>
-    <input type="submit" name="submit" value="submit">
-  </form>
+  <header>
+    <nav class="navbar">
+      <span class="logo">RJE</span>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#certifications">Certifications</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <main>
+    <section>
+      <h1 class="section-title">Let’s Connect</h1>
+      <p class="section-description">Whether you have a project in mind, need a collaborator, or simply want to exchange ideas about interactive media, feel free to reach out.</p>
+      <div class="card-grid">
+        <article class="card fade-in" style="animation-delay: 0.1s;">
+          <h3>Direct Channels</h3>
+          <ul>
+            <li><a href="mailto:rjaramilloe97@gmail.com?subject=Let%27s%20build%20something">Gmail &mdash; Business</a></li>
+            <li><a href="mailto:rafael_jaramillo_e@hotmail.com?subject=Hello%20Rafael">Outlook &mdash; Personal</a></li>
+            <li><a href="https://www.fiverr.com/rjaramilloe97?up_rollout=true">Fiverr &mdash; Freelance Collaborations</a></li>
+          </ul>
+        </article>
+        <article class="card fade-in" style="animation-delay: 0.2s;">
+          <h3>Share a Message</h3>
+          <form action="mailto:rjaramilloe97@gmail.com?subject=Portfolio%20Inquiry" method="post" enctype="text/plain">
+            <label for="name">Name</label>
+            <input id="name" type="text" name="yourName" placeholder="Your name" required>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="yourEmail" placeholder="you@example.com" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="yourMessage" rows="6" placeholder="Tell me about your idea"></textarea>
+            <input type="submit" name="submit" value="Send message">
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Rafael Jaramillo Estrada. Ready to explore new digital worlds together.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
-
 </html>
