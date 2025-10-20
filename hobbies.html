@@ -1,18 +1,60 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Hobbies</title>
-    <link rel="stylesheet" href="css/styles.css">
-  </head>
-  <body>
-    <h1>Hobbies</h1>
-    <ol>
-      <li>Gaming</li>
-      <li>Game Design</li>
-      <li>Web Dev</li>
-      <li>Reading</li>
-      <li>App Design</li>
-      </ol>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hobbies | Rafael Jaramillo Estrada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <span class="logo">RJE</span>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#certifications">Certifications</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="section-title">Creative Fuel</h1>
+      <p class="section-description">The experiences that inspire my design intuition, storytelling instincts, and curiosity for emerging technology.</p>
+      <div class="card-grid">
+        <article class="card fade-in" style="animation-delay: 0.1s;">
+          <h3>Indie &amp; AAA Gaming</h3>
+          <p>Exploring world-building, systems design, and player psychology to inform engaging interactive experiences.</p>
+        </article>
+        <article class="card fade-in" style="animation-delay: 0.2s;">
+          <h3>Game Design Experiments</h3>
+          <p>Rapid prototyping with Unity and Unreal Engine to push narrative mechanics and cross-platform storytelling.</p>
+        </article>
+        <article class="card fade-in" style="animation-delay: 0.3s;">
+          <h3>Web &amp; App Concepts</h3>
+          <p>Designing concept interfaces and micro-interactions that blend utility with cinematic motion.</p>
+        </article>
+        <article class="card fade-in" style="animation-delay: 0.4s;">
+          <h3>Reading &amp; Research</h3>
+          <p>Diving into experience design, leadership, and speculative fiction to fuel fresh perspectives.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Rafael Jaramillo Estrada. Inspiration is everywhere—let’s harness it.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
 </html>
